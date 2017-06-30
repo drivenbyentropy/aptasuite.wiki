@@ -1,5 +1,5 @@
 # Overview
-* [What is AptaSUITE?][home]
+[What is AptaSUITE?][home]
 # Installation
 
 # Manual
