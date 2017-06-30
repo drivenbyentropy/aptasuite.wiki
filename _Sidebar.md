@@ -1,5 +1,5 @@
 # Overview
-[What is AptaSUITE?][whatisaptasuite]
+[What is AptaSUITE?][whatisaptasuite]<br>
 [System Requirements][systemrequirements]
 # Installation
 [Precompiled executables][precompiledexecutables]<br>
