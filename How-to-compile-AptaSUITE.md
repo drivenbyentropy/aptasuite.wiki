@@ -5,8 +5,10 @@ git clone https://github.com/drivenbyentropy/aptasuite.git
 cd aptasuite
 mvn package
 ```
-This will create a `jar` file called `AptaSuite-jar-with-dependencies.jar` in the `target` folder. You can now use AptaSUITE as follows 
+This will create a `jar` file called `AptaSuite-jar-with-dependencies.jar` in the `target` folder. You can now call AptaSUITE as follows:
 
 ```shell
 java -jar /path/to/aptasuite.jar [options]
 ```
+
+Please refer to the manual for all options and on how to use AptaSUITE properly.
