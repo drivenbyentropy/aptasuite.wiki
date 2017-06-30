@@ -57,7 +57,19 @@ Currently, the following options are available:
                                             configuration file
 ```
 
-For example, in order to import a SELEX experiment into AptaSUITE and export all unique species along with their corresponding counts in each selection cycle, AptaSUITE can be called as follows:
+For example, in order to import a SELEX experiment (using AptaPLEX) into AptaSUITE and export all unique species along with their corresponding counts in each selection cycle, AptaSUITE can be called as follows:
 ```
 java -jar aptasuite.jar -parse -export pool -config path/to/configuration/file
+```
+Note that with the default configuration, importing data (-parse), predicting secondary structure information (-structures), as well as clustering data (-cluster) only need to be performed once as the results are stored on disk and retrieved on subsequent calls to AptaSUITE. For instance, in order to run AptaTRACE on the same data imported before, the following call suffices:
+```
+java -jar aptasuite.jar -structures -trace -config path/to/configuration/file
+```
+If instead 
+```
+java -jar aptasuite.jar -parse -structures -trace -config path/to/configuration/file
+```
+is called, any previous data for this experiment will be deleted from disk and imported again. Similarly, after predicting all secondary structures (-structures), AptaTRACE can be called with different parameters (by modifying the configuration file) by simply issuing the following command:
+```
+java -jar aptasuite.jar -trace -config path/to/configuration/file
 ```
