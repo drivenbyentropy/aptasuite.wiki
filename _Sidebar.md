@@ -2,6 +2,7 @@
 [What is AptaSUITE?][whatisaptasuite]
 # Installation
 [Precompiled Executables][precompiledexecutables]
+
 [Compiling from source][compilingfromsource]
 # Manual
 
