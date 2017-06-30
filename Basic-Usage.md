@@ -7,7 +7,7 @@ java -jar /path/to/aptacluster.jar -option1 [-option2] ... [-optionN] -config pa
 ```
 
 Currently, the following options are available:
-```bash
+```
 java -jar /path/to/aptacluster.jar [-help] [-parse | -simulate] [-cluster]  
      [-structures] [-trace] [-export <pool,cycles,clusters,structure>] -config <path> 
  -cluster                                   Applies AptaCLUSTER to the
