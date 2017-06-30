@@ -8,8 +8,6 @@ java -jar /path/to/aptacluster.jar -option1 [-option2] ... [-optionN] -config pa
 
 Currently, the following options are available:
 ```
-java -jar /path/to/aptacluster.jar [-help] [-parse | -simulate] [-cluster]  
-     [-structures] [-trace] [-export <pool,cycles,clusters,structure>] -config <path> 
  -cluster                                   Applies AptaCLUSTER to the
                                             dataset using the parameters
                                             as specified in the
@@ -57,4 +55,9 @@ java -jar /path/to/aptacluster.jar [-help] [-parse | -simulate] [-cluster]
                                             dataset using the parameters
                                             as specified in the
                                             configuration file
+```
+
+For example, in order to import a SELEX experiment into AptaSUITE and export all unique species along with their corresponding counts in each selection cycle, AptaSUITE can be called as follows:
+```
+java -jar aptasuite.jar -parse -export pool -config path/to/configuration/file
 ```
