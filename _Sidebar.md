@@ -6,4 +6,4 @@
 
 
 [whatisaptasuite]: https://github.com/drivenbyentropy/aptasuite/wiki/What-is-AptaSUITE%3F
-[precompiledexecutables]: 
+[precompiledexecutables]: https://github.com/drivenbyentropy/aptasuite/wiki/Precompiled-Executables
