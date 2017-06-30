@@ -1,8 +1,9 @@
 # Overview
-[What is AptaSUITE?][home]
+[What is AptaSUITE?][whatisaptasuite]
 # Installation
-
+[Precompiled Executables][precompiledexecutables]
 # Manual
 
 
-[home]: https://github.com/drivenbyentropy/aptasuite/wiki/AptaSUITE-Overview
+[whatisaptasuite]: https://github.com/drivenbyentropy/aptasuite/wiki/What-is-AptaSUITE%3F
+[precompiledexecutables]: 
