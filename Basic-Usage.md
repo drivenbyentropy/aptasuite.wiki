@@ -69,7 +69,7 @@ If instead
 ```
 java -jar aptasuite.jar -parse -structures -trace -config path/to/configuration/file
 ```
-is called, any previous data for this experiment will be deleted from disk and imported again. Similarly, after predicting all secondary structures (-structures), AptaTRACE can be called with different parameters (by modifying the configuration file) by simply issuing the following command:
+is called, any previous data for this experiment will be deleted from disk and imported again. Similarly, after predicting all secondary structures (-structures), AptaTRACE can be called with different parameters by modifying the configuration file and issuing the following command:
 ```
 java -jar aptasuite.jar -trace -config path/to/configuration/file
 ```
