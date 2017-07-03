@@ -1,6 +1,6 @@
 When sequencing aptamers from HT-SELEX experiments, individual selection cycles are typically sequenced together via a technique known as multiplexing. Multiplexing involves extending aptamers from each round of selection with a unique barcode, a known sequence of typically 5-10 nt in length. The aptamers of the individual selection cycles are consequently mixed and sequenced together and separated (demultiplexed) downstream using computational tools. While a number of general-purpose demultiplexing software exists, non of these takes the specific properties and structure of aptamers into account. For instance, aptamers are usually composed of a randomized region of predefined length and flanked by primer sites required during the amplification stages of SELEX. Furthermore, depending on the read length used during sequencing, the aptamers might be smaller and the reads hence contain additional nucleotides after the 3' primer which are required to be removed prior to analysing the data. 
 
-AptaSUITE utilizes [AptaPLEX](https://www.ncbi.nlm.nih.gov/pubmed/27080809), an efficient and multithreaded demultiplexer that is specifically designed for HT-SELEX data, taking the unique properties of aptamers into account. Given the data (single end and paired-end is supported) from an HT-SELEX experiment in fastq format, AptaPLEX is capable of partitioning the reads into the individual selection cycles based on the barcodes used during sequencing. Simultaneously, AptaPLEX identifies the 5' primer and the 3' primer in each read and removes any additional nucleotides on either side that do not belong to the original aptamer. AptaPLEX is capable of fuzzy matching for both, the barcode and primers, allowing for a user-specified number of mismatches between the best match of the read and barcode/primers. Additionally, for paired-end data, AptaPLEX automatically corrects mismatches between forward and reverse reads up to a user-defined threshold. AptaPLEX automatically handles gzip compressed files and makes use of all available processing resources via its multi-threaded design while minimizing memory usage.
+AptaSUITE utilizes [AptaPLEX](https://www.ncbi.nlm.nih.gov/pubmed/27080809), an efficient and multithreaded demultiplexer that is specifically designed for HT-SELEX data, taking the unique properties of aptamers into account. Given the data (single end and paired-end is supported) from an HT-SELEX experiment in fastq format, AptaPLEX is capable of partitioning the reads into the individual selection cycles based on the barcodes used during sequencing. Simultaneously, AptaPLEX identifies the 5' primer and the 3' primer in each read and removes any additional nucleotides on either side that do not belong to the original aptamer. AptaPLEX is capable of fuzzy matching for both, the barcode and primers, allowing for a user-specified number of mismatches between the best match of the read and barcode/primers. Additionally, for paired-end data, AptaPLEX automatically corrects mismatches between forward and reverse reads up to a user-defined threshold. AptaPLEX automatically handles gzip compressed files and makes use of all available processing resources via its multi-threaded design while minimizing memory usage. This java version of AptaPLEX uses components of the excellent [MiTool](https://github.com/milaboratory/mitools) library for its operations.
 
 AptaPLEX can be called with the following command within AptaSUITE:
 ```
@@ -67,3 +67,15 @@ Currently, AptaPLEX supports a number of different input formats for the sequenc
 # Current options are: FastqReader, RawReader
 AptaplexParser.reader = FastqReader
 ```
+In addition, the stringency of the parser can be modified with the following parameters
+```
+
+			     put("AptaplexParser.PairedEndMinOverlap", 15); // Milab option: smallest overlap required when creating contig
+			     put("AptaplexParser.PairedEndMaxMutations", 5); // Maximal number of mutations in the overlapping region for a sequence to be accepted
+			     put("AptaplexParser.PairedEndMaxScoreValue", 55); // Highest score of the current quality score model 55 for phred
+			     put("AptaplexParser.BarcodeTolerance", 1); // Maximal number of mutations allowed in the barcodes
+			     put("AptaplexParser.PrimerTolerance", 3); // Maximal number of mutations allowed in the primers
+
+```
+
+ put("AptaplexParser.BlockingQueueSize", 500); // 10
