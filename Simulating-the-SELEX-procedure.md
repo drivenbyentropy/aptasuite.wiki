@@ -27,8 +27,8 @@ Aptasim.HmmFile = /path/to/markov/model
 All other aspects of the selection can be modified with the following parameters
 
 ```bash
-# The degree of the Markov model. The larger this value, the more higher order dependencies
-# will be captured from the training data
+# The degree of the Markov model. The larger this value, the more higher order 
+# dependencies will be captured from the training data
 Aptasim.HmmDegree = 2 
 
 # Length of the randomized region in the generated aptamers
@@ -49,7 +49,8 @@ Aptasim.MaxSequenceCount = 10
 # The maximal sequence affinity for non-seeds (INT range: 0-100)
 Aptasim.MaxSequenceAffinity = 25
 
-# If no training data is specified, create pool based on this distribution (order A,C,G,T)
+# If no training data is specified, create pool based on this distribution 
+# (order A,C,G,T)
 Aptasim.NucleotideDistribution = 0.25, 0.25, 0.25, 0.25
 
 # The percentage of sequences that remain after selection (DOUBLE range: 0-1)
