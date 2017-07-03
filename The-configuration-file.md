@@ -6,7 +6,7 @@ Each parameter in the file takes the shape of
 Category.property = value
 ```
 
-## Mandatory Parameters
+### Mandatory Parameters
 
 A minimal configuration file must contain at least a description of the SELEX experiment to be processed. This includes a name for the experiment (e.g. the target it was selected against), a short description of the experiment, a project path which will be used to store all data in, and the primer sequences used for the amplification stages of the protocol.
 ```bash
@@ -72,4 +72,30 @@ StructurePool.backend = MapDBStructurePool
 
 Currently, the only available back-ends for the these APIs are the ones indicated above, however additional back-ends are planned in future releases. The current implementations are based on [MapDB](https://github.com/jankotek/mapdb) and designed for memory efficient storage of structured data. In fact, using MapDB allows AptaSUITE to run efficiently on modern desktop systems instead of having to rely on high-performance, memory-extensive server solutions. 
 
-In what follows, any parameters specific to the MapDB back-ends are described.
+In what follows, any parameters and their default values specific to the MapDB back-ends are described.
+```bash
+# In order to avoid time-consuming disk I/O, a bloom filter is used to store the information 
+# whether an aptamer is present in the pool or not. This value should be at least a large as
+# the total number of reads that were sequenced.
+MapDBAptamerPool.bloomFilterCapacity = 500000000
+
+# The corresponding collision probability of the bloom filter. The smaller this value the 
+# more memory this data structure will consume.
+MapDBAptamerPool.bloomFilterCollisionProbability = 0.001
+
+# To prevent the creation of large files on disk which would yield slower lookup times,
+# the pool is partitioned into smaller units with the capacity as specified below.
+MapDBAptamerPool.maxTreeMapCapacity = 1000000
+
+# The corresponding collision probability of the bloom filter used for the selection 
+# cycle implementation. The capacity has the same value as MapDBAptamerPool.bloomFilterCapacity
+MapDBSelectionCycle.bloomFilterCollisionProbability = 0.001
+
+# The corresponding collision probability of the bloom filter used for the structure 
+# information. The capacity has the same value as MapDBAptamerPool.bloomFilterCapacity
+MapDBStructurePool.bloomFilterCollisionProbability = 0.001
+
+# To prevent the creation of large files on disk which would yield slower lookup times,
+# the structure information is partitioned into smaller units with the capacity as specified below.
+MapDBStructurePool.maxTreeMapCapacity = 500000
+```
