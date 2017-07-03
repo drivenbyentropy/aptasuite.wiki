@@ -15,3 +15,38 @@ N(A)-BARCODE-N(B)-PRIMER5-N(C)-PRIMER3-N(D)
 where N(A),N(B),N(C), and N(D) can be an arbitrary nucleotide sequence of any length (including 0).
 
 ### Mandatory Configuration File Parameters
+The following options must be specified on order for AptaPLEX to succeed.
+```bash
+# If the data has previously been de-multiplexed using a third party tool and is 
+# present as one file per selection cycle, set this value to true. The default is false.
+AptaplexParser.isPerFile = False
+```
+
+If `AptaplexParser.isPerFile = True`, the following parameters specify the input data
+```bash
+# An equal number of files as there are selection cycles must be specified and in the same order
+AptaplexParser.forwardFiles = path/to/round_0.fastq
+AptaplexParser.forwardFiles = path/to/round_1.fastq
+AptaplexParser.forwardFiles = path/to/round_3.fastq
+AptaplexParser.forwardFiles = path/to/round_5.fastq
+```
+If `AptaplexParser.isPerFile = False` the configuration looks slightly different
+```bash
+# One or more input files for the forward reads. If the data was is not paired-end,
+# specify the single-end data here.
+AptaplexParser.forwardFiles = path/to/forward/reads1.fastq
+AptaplexParser.forwardFiles = path/to/forward/reads2.fastq
+                            .
+                            .
+                            .
+AptaplexParser.forwardFiles = path/to/forward/readsN.fastq
+
+# One or more input files for the reverse reads. The number and order of the files
+# must coincide with the forwardFiles.
+AptaplexParser.reverseFiles= path/to/reverse/reads1.fastq
+AptaplexParser.reverseFiles= path/to/reverse/reads2.fastq
+                            .
+                            .
+                            .
+AptaplexParser.reverseFiles = path/to/reverse/readsN.fastq
+```
