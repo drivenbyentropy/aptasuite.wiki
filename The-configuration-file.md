@@ -6,6 +6,8 @@ Each parameter in the file takes the shape of
 Category.property = value
 ```
 
+## Mandatory Parameters
+
 A minimal configuration file must contain at least a description of the SELEX experiment to be processed. This includes a name for the experiment (e.g. the target it was selected against), a short description of the experiment, a project path which will be used to store all data in, and the primer sequences used for the amplification stages of the protocol.
 ```bash
 # Experiment configuration
