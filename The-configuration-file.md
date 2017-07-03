@@ -39,11 +39,6 @@ SelectionCycle.round = 3
 SelectionCycle.isControlSelection = False
 SelectionCycle.isCounterSelection = False
 
-SelectionCycle.name = Round4
-SelectionCycle.round = 4
-SelectionCycle.isControlSelection = False
-SelectionCycle.isCounterSelection = False
-
 SelectionCycle.name = Round5
 SelectionCycle.round = 5
 SelectionCycle.isControlSelection = False
