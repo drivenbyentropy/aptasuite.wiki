@@ -7,6 +7,7 @@
 # Manual
 [Basic usage][basicusage]<br>
 [The configuration file][configurationfile]
+[Importing HTS data][importinghtsdata]
 
 [whatisaptasuite]: https://github.com/drivenbyentropy/aptasuite/wiki/What-is-AptaSUITE%3F
 [precompiledexecutables]: https://github.com/drivenbyentropy/aptasuite/wiki/Precompiled-Executables
@@ -14,3 +15,4 @@
 [systemrequirements]: https://github.com/drivenbyentropy/aptasuite/wiki/System-requirements
 [basicusage]: https://github.com/drivenbyentropy/aptasuite/wiki/Basic-Usage
 [configurationfile]: https://github.com/drivenbyentropy/aptasuite/wiki/The-configuration-file
+[importinghtsdata] : https://github.com/drivenbyentropy/aptasuite/wiki/Importing-HTS-data
