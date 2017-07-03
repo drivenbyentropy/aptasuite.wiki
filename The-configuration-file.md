@@ -45,11 +45,25 @@ SelectionCycle.isControlSelection = False
 SelectionCycle.isCounterSelection = False
 ```
 
-In addition, the following optional parameters can be changed from their default values. This however should only be required if AptaSUITE runs into performance issues.
+### Default Parameters
+In addition, the following optional parameters can be changed from their default values. This however should only be required if AptaSUITE runs into performance or memory issues.
 
 ```bash
 # Specifies the maximal number of CPU cores to be used in the multi-threaded parts 
 # of AptaSUITE. If this value is larger then the available number of cores, the 
 # smaller of both values is taken.
 Performance.maxNumberOfCores = 30
+```
+
+AptaSUITE is designed with flexibility in mind. It provides APIs for storage, retrieval, and manipulation of aptamer sequences, selection cycle composition, structure information, as well as cluster information which can be implemented by different data structures. These backends can be chosen with the following parameters:
+```bash
+# The default backend for storing aptamer sequence information
+AptamerPool.backend = MapDBAptamerPool
+
+# The default backend for storing the counts of each aptamer in a
+# particular selection cycle
+SelectionCycle.backend = MapDBSelectionCycle
+
+# The default backend storing the secondary structure information 
+StructurePool.backend = MapDBStructurePool
 ```
