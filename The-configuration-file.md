@@ -55,15 +55,19 @@ In addition, the following optional parameters can be changed from their default
 Performance.maxNumberOfCores = 30
 ```
 
-AptaSUITE is designed with flexibility in mind. It provides APIs for storage, retrieval, and manipulation of aptamer sequences, selection cycle composition, structure information, as well as cluster information which can be implemented by different data structures. These backends can be chosen with the following parameters:
+AptaSUITE is designed with flexibility in mind. It provides APIs for storage, retrieval, and manipulation of aptamer sequences, selection cycle composition, structure information, as well as cluster information which can be implemented by different data structures. These back-ends can be chosen with the following parameters:
 ```bash
-# The default backend for storing aptamer sequence information
+# The default back-end for storing aptamer sequence information
 AptamerPool.backend = MapDBAptamerPool
 
-# The default backend for storing the counts of each aptamer in a
+# The default back-end for storing the counts of each aptamer in a
 # particular selection cycle
 SelectionCycle.backend = MapDBSelectionCycle
 
-# The default backend storing the secondary structure information 
+# The default back-end storing the secondary structure information 
 StructurePool.backend = MapDBStructurePool
 ```
+
+Currently, the only available back-ends for the these APIs are the ones indicated above, however additional back-ends are planned in future releases. The current implementations are based on [MapDB](https://github.com/jankotek/mapdb) and designed for memory efficient storage of structured data. In fact, using MapDB allows AptaSUITE to run efficiently on modern desktop systems instead of having to rely on high-performance, memory-extensive server solutions. 
+
+In what follows, any parameters specific to the MapDB back-ends are described.
