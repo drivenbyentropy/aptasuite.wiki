@@ -68,14 +68,25 @@ Currently, AptaPLEX supports a number of different input formats for the sequenc
 AptaplexParser.reader = FastqReader
 ```
 In addition, the stringency of the parser can be modified with the following parameters
+```bash
+# For paired-end data only. The smallest overlap required between the forward and 
+# reverse read when creating a single contig out of the two.
+AptaplexParser.PairedEndMinOverlap = 15
+
+# Maximal number of mutations in the overlapping region for a sequence to be accepted
+AptaplexParser.PairedEndMaxMutations = 5
+
+# Highest score of the current quality. 55 for phred model. 
+AptaplexParser.PairedEndMaxScoreValue = 55
+
+# Maximal number of mutations allowed in the barcodes
+AptaplexParser.BarcodeTolerance = 1
+
+# Maximal number of mutations allowed in the primer regions
+AptaplexParser.PrimerTolerance = 3 
 ```
 
-			     put("AptaplexParser.PairedEndMinOverlap", 15); // Milab option: smallest overlap required when creating contig
-			     put("AptaplexParser.PairedEndMaxMutations", 5); // Maximal number of mutations in the overlapping region for a sequence to be accepted
-			     put("AptaplexParser.PairedEndMaxScoreValue", 55); // Highest score of the current quality score model 55 for phred
-			     put("AptaplexParser.BarcodeTolerance", 1); // Maximal number of mutations allowed in the barcodes
-			     put("AptaplexParser.PrimerTolerance", 3); // Maximal number of mutations allowed in the primers
-
+AptaPLEX processes the reads in parallel using a producer-consumer model. The size of the queue containing the items to be processed can be controlled with
+```bash
+AptaplexParser.BlockingQueueSize = 500
 ```
-
- put("AptaplexParser.BlockingQueueSize", 500); // 10
