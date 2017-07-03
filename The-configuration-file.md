@@ -48,7 +48,8 @@ SelectionCycle.isCounterSelection = False
 In addition, the following optional parameters can be changed from their default values. This however should only be required if AptaSUITE runs into performance issues.
 
 ```bash
-# Specifies the maximal number of CPU cores to be used in the multi-threaded parts of AptaSUITE.
-# If this value is larger then the available number of cores, the smaller of both values is taken.
+# Specifies the maximal number of CPU cores to be used in the multi-threaded parts 
+# of AptaSUITE. If this value is larger then the available number of cores, the 
+# smaller of both values is taken.
 Performance.maxNumberOfCores = 30
 ```
