@@ -30,7 +30,7 @@ AptaplexParser.forwardFiles = path/to/round_1.fastq
 AptaplexParser.forwardFiles = path/to/round_3.fastq
 AptaplexParser.forwardFiles = path/to/round_5.fastq
 ```
-If `AptaplexParser.isPerFile = False` the configuration looks slightly different
+If `AptaplexParser.isPerFile = False` the configuration looks slightly different. In addition the barcodes (indices) must be specified in the same order as the selection cycles.
 ```bash
 # One or more input files for the forward reads. If the data was is not paired-end,
 # specify the single-end data here.
@@ -49,4 +49,12 @@ AptaplexParser.reverseFiles= path/to/reverse/reads2.fastq
                             .
                             .
 AptaplexParser.reverseFiles = path/to/reverse/readsN.fastq
+
+# The five prime barcodes. Must be in the same order as SelectionCycles
+AptaplexParser.barcodes5Prime = ATGCGT, GACGAC, GGTACC, TCGTAG, CCATGG 
+
+# OPTIONAL (specify only if present in the sequencing data), the three 
+# prime barcodes. Must be in order of SelectionCycles.
+AptaplexParser.barcodes3Prime = TAGCCA, ATCGAT, AATCAA, ATCGTA, GGTTAA 
 ```
+
