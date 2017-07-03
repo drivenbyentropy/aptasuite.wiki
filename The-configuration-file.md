@@ -1,1 +1,1 @@
-TODO
+Since AptaSUITE comprises a collection of tools, passing all relevant configuration parameters over the command line would be very time consuming and ineffective. Hence, a central configuration files together with sensible default values where applicable is used and passed to AptaSUITE with each call. In the following the general architecture of the file is discussed, as well as a list of default parameters providing a basic configuration for AptaSUITE. Additional required parameters for each subroutine are discussed in their corresponding sections of the manual.
