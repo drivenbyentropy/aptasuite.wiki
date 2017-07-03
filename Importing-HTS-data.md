@@ -50,7 +50,7 @@ AptaplexParser.reverseFiles= path/to/reverse/reads2.fastq
                             .
 AptaplexParser.reverseFiles = path/to/reverse/readsN.fastq
 
-# The five prime barcodes. Must be in the same order as SelectionCycles
+# The five prime barcodes. Must be comma separated and in the same order as SelectionCycles
 AptaplexParser.barcodes5Prime = ATGCGT, GACGAC, GGTACC, TCGTAG, CCATGG 
 
 # OPTIONAL (specify only if present in the sequencing data), the three 
@@ -58,3 +58,10 @@ AptaplexParser.barcodes5Prime = ATGCGT, GACGAC, GGTACC, TCGTAG, CCATGG
 AptaplexParser.barcodes3Prime = TAGCCA, ATCGAT, AATCAA, ATCGTA, GGTTAA 
 ```
 
+### Default Parameters
+Currently, AptaPLEX supports a number of different input formats for the sequence reads, the default of which is currently `fastq`. The format can be changed as follows:
+```bash
+# Specifies the reader for the sequences depending on the input format. This is case sensitive.
+# Current options are: FastqReader, RawReader
+AptaplexParser.reader = FastqReader
+```
