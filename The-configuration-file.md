@@ -9,16 +9,43 @@ Category.property = value
 A minimal configuration file must contain at least a description of the SELEX experiment to be processed. This includes a name for the experiment (e.g. the target it was selected against), a short description of the experiment, a project path which will be used to store all data in, and the primer sequences used for the amplification stages of the protocol.
 ```bash
 # Experiment configuration
-Experiment.name = "AptaTRACE"
-Experiment.description = "A short description on the selection details"
+Experiment.name = "SELEX against target X"
+Experiment.description = "5 rounds of selection including the initial pool"
 # on windows use C:/path/to/project/folder 
 Experiment.projectPath = /path/to/project/folder 
 
 Experiment.primer5 = GGGAGGACGATGCGG
-# OPTIONAL, only specify if the 3' primer was part of the sequenced data
-# if not specified, we need Experiment.randomizedRegionSize
+# OPTIONAL, only specify if the 3' primer was part of the sequenced data.
+# If not specified, we need to specify the randomized region size
 Experiment.primer3 = CAGACGACTCGCCCGA
 # Experiment.randomizedRegionSize = 40
 ```
 
+Next, for each sequenced selection cycle, AptaSUITE requires a name, the round number, and information regarding control/counter selection to be specified.
+```bash
+### Selection Cycle Information ###
+SelectionCycle.name = Round0
+SelectionCycle.round = 0
+SelectionCycle.isControlSelection = False
+SelectionCycle.isCounterSelection = False
 
+SelectionCycle.name = Round1
+SelectionCycle.round = 1
+SelectionCycle.isControlSelection = False
+SelectionCycle.isCounterSelection = False
+
+SelectionCycle.name = Round3
+SelectionCycle.round = 3
+SelectionCycle.isControlSelection = False
+SelectionCycle.isCounterSelection = False
+
+SelectionCycle.name = Round4
+SelectionCycle.round = 4
+SelectionCycle.isControlSelection = False
+SelectionCycle.isCounterSelection = False
+
+SelectionCycle.name = Round5
+SelectionCycle.round = 5
+SelectionCycle.isControlSelection = False
+SelectionCycle.isCounterSelection = False
+```
