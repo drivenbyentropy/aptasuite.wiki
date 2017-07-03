@@ -6,7 +6,7 @@
 [Compiling from source][compilingfromsource]
 # Manual
 [Basic usage][basicusage]<br>
-[The configuration file][configurationfile]
+[The configuration file][configurationfile]<br>
 [Importing HTS data][importinghtsdata]
 
 [whatisaptasuite]: https://github.com/drivenbyentropy/aptasuite/wiki/What-is-AptaSUITE%3F
