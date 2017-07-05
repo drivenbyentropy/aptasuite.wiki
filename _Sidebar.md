@@ -8,8 +8,8 @@
 [Basic usage][basicusage]<br>
 [The configuration file][configurationfile]<br>
 [Importing HTS data][importinghtsdata]<br>
-[Simulating the SELEX procedure][simulatingselex]
-[Clustering aptamers by sequence similarity][clusteringaptamersbysequencesimilarity]
+[Simulating the SELEX procedure][simulatingselex]<br>
+[Clustering aptamers by sequence][clusteringaptamersbysequencesimilarity]
 
 [whatisaptasuite]: https://github.com/drivenbyentropy/aptasuite/wiki/What-is-AptaSUITE%3F
 [precompiledexecutables]: https://github.com/drivenbyentropy/aptasuite/wiki/Precompiled-Executables
