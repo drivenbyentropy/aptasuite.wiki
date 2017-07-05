@@ -6,3 +6,16 @@ Assuming that data was previously imported (or simulated), AptaCluster can be ca
 ```
 java -jar aptasuite.jar -cluster -config /path/to/configuration/file 
 ```
+
+### Mandatory Configuration File Parameters
+The minimal information required for AptaCLUSTER to run is the randomized region size of the aptamers to be clustered as well as the locality sensitive hashing dimension defining the whithin-cluster similarity. 
+```
+# Defines the aptamers to be clustered. All species in the database which differ in size 
+# from the specified value will be ignored from the clustering process.
+Aptacluster.RandomizedRegionSize = 40
+
+# The size of the locality sensitive hash dimension. It defines how many indices from the 
+# randomized region will be sampled during the process. Must be smaller or equal to 
+# Aptacluster.RandomizedRegionSize
+Aptacluster.LSHDimension = 30
+```
