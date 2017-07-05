@@ -10,7 +10,7 @@
 [Importing HTS data][importinghtsdata]<br>
 [Simulating the SELEX procedure][simulatingselex]<br>
 [Clustering aptamers by sequence][clusteringaptamersbysequencesimilarity]<br>
-[Sequence‐structure motif identification][sequencestructuremotifidentification]
+[Sequence‐structure motif discovery][sequencestructuremotifidentification]
 
 [whatisaptasuite]: https://github.com/drivenbyentropy/aptasuite/wiki/What-is-AptaSUITE%3F
 [precompiledexecutables]: https://github.com/drivenbyentropy/aptasuite/wiki/Precompiled-Executables
