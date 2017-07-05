@@ -9,7 +9,7 @@
 [The configuration file][configurationfile]<br>
 [Importing HTS data][importinghtsdata]<br>
 [Simulating the SELEX procedure][simulatingselex]<br>
-[Clustering aptamers by sequence][clusteringaptamersbysequencesimilarity]
+[Clustering aptamers by sequence][clusteringaptamersbysequencesimilarity]<br>
 [Sequence‐structure motif identification][sequencestructuremotifidentification]
 
 [whatisaptasuite]: https://github.com/drivenbyentropy/aptasuite/wiki/What-is-AptaSUITE%3F
