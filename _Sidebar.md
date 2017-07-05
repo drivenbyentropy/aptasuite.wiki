@@ -9,6 +9,7 @@
 [The configuration file][configurationfile]<br>
 [Importing HTS data][importinghtsdata]<br>
 [Simulating the SELEX procedure][simulatingselex]
+[Clustering aptamers by sequence similarity][clusteringaptamersbysequencesimilarity]
 
 [whatisaptasuite]: https://github.com/drivenbyentropy/aptasuite/wiki/What-is-AptaSUITE%3F
 [precompiledexecutables]: https://github.com/drivenbyentropy/aptasuite/wiki/Precompiled-Executables
@@ -18,3 +19,4 @@
 [configurationfile]: https://github.com/drivenbyentropy/aptasuite/wiki/The-configuration-file
 [importinghtsdata]: https://github.com/drivenbyentropy/aptasuite/wiki/Importing-HTS-data
 [simulatingselex]: https://github.com/drivenbyentropy/aptasuite/wiki/Simulating-the-SELEX-procedure
+[clusteringaptamersbysequencesimilarity]: https://github.com/drivenbyentropy/aptasuite/wiki/Clustering-aptamers-by-sequence-similarity
