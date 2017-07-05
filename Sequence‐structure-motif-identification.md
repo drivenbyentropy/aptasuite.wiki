@@ -77,3 +77,20 @@ TTTAAG	--TTTAAG--
 TTAAGA	---TTAAGA-
 TAAGAA	----TAAGAA
 ```
+
+#### aptatrace_K_clusX_pwm.txt
+This file contains the PWM representing the motif. The first line is the header describing the content of each column. The first column contains the positions of the PWM whereas the remaining columns represent the order of the nucleotides in the file. The following lines contain the positions and the frequencies of the nucleotides as indicated in the header.
+**Example (motif of length 10):**
+```
+PO A G T/U C
+1 0.01 0.79 0.19 0.01
+2 0.00 0.10 0.89 0.00
+3 0.00 0.00 1.00 0.00
+4 0.90 0.00 0.10 0.00
+5 0.93 0.05 0.01 0.01
+6 0.22 0.53 0.05 0.20
+```
+
+#### aptatrace_K_clusX_pwm.pdf
+This file contains the sequence logo in PDF format corresponding to the aptatrace_K_clusX_pwm.txt described above. 
+**Example (motif of length 6):**
