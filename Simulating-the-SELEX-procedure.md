@@ -27,7 +27,7 @@ Aptasim.HmmFile = /path/to/markov/model
 All other aspects of the selection can be modified with the following parameters
 
 ```bash
-# The degree of the Markov model. The larger this value, the more higher order 
+# The degree of the Markov model. The larger this value, the more higher-order 
 # dependencies will be captured from the training data
 Aptasim.HmmDegree = 2 
 
