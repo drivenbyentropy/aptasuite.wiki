@@ -39,3 +39,16 @@ Aptatrace.OutputClusters = True
 # to this value are taken into account.
 Aptatrace.Alpha = 10
 ```
+
+### Output Format
+AptaTRACE is designed to identify k-mers with significant context shifting scores and to group these into meaningful motifs. AptaTRACE's outputs all results in the folder `results` which is created in the `Experiment.projectPath` directory as specified in the configuration file. For each identified cluster, AptaTRACE generates the following files:
+* aptatrace_K_clusX.txt: Score and k-mers constituting the motif
+* aptatrace_K_clusX_pwm.txt: Sequence logo frequencies
+* aptatrace_K_clusX_pwm.pdf: Sequence logo of the motif
+* aptatrace_K_clusX_context.txt: Context trace probabilities
+* aptatrace_K_clusX_context.pdf: Context trace of the motif
+* aptatrace_K_clusX_aptamers.txt: Aptamers matching this motif
+Here, X stand for the cluster number starting from 1 in increasing order accoring to their statistical significance, and K is the k-mer length. In what follows, a detailed description of each of these files content is provided:
+
+#### aptatrace_K_clusX.txt
+This file contains the statistical significance of the seed k-mer's p-value, followed by the set of k-mers constituting the motif and their alignment configuration.
