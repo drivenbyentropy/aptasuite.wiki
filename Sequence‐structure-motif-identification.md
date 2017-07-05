@@ -51,4 +51,29 @@ AptaTRACE is designed to identify k-mers with significant context shifting score
 Here, X stand for the cluster number starting from 1 in increasing order accoring to their statistical significance, and K is the k-mer length. In what follows, a detailed description of each of these files content is provided:
 
 #### aptatrace_K_clusX.txt
-This file contains the statistical significance of the seed k-mer's p-value, followed by the set of k-mers constituting the motif and their alignment configuration.
+This file contains the statistical significance of the seed k-mer's p-value, followed by the set of k-mers constituting the motif and their alignment configuration.<br>
+**File Format:**
+```txt
+SEED-P-VALUE SEED-LAST-POOL-PROPORTION
+SEED-KMER SEED-ALIGNMENT	
+KMER1 KMER1-ALIGNMENT
+.
+.
+.
+KMERn KMERn-ALIGNMENT
+```
+
+**Example:**
+```
+7.65103e-24	1.09%
+GTTAAG	--GTTAAG--
+TGGTTA	-TGGTTA---
+GGTTAA	-GGTTAA---
+CCGTTA	CCGTTA----
+GTTAAC	--GTTAAC--
+GTTAAA	--GTTAAA--
+CGTTAA	-CGTTAA---
+TTTAAG	--TTTAAG--
+TTAAGA	---TTAAGA-
+TAAGAA	----TAAGAA
+```
