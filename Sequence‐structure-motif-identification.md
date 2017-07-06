@@ -94,5 +94,4 @@ PO A G T/U C
 #### aptatrace_K_clusX_pwm.pdf
 This file contains the sequence logo in PDF format corresponding to the aptatrace_K_clusX_pwm.txt described above. <br>
 **Example (motif of length 6):**
-![PWM|medium](https://www.ncbi.nlm.nih.gov/CBBresearch/Przytycka/software/aptatools/images/pwm.png =250x)
-
+<img src="https://www.ncbi.nlm.nih.gov/CBBresearch/Przytycka/software/aptatools/images/pwm.png" alt="PWM" style="width: 200px;"/>
