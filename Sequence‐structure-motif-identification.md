@@ -41,7 +41,7 @@ Aptatrace.Alpha = 10
 ```
 
 ### Output Format
-AptaTRACE is designed to identify k-mers with significant context shifting scores and to group these into meaningful motifs. AptaTRACE's outputs all results in the folder `results` which is created in the `Experiment.projectPath` directory as specified in the configuration file. For each specific set of parameters, AptaTRACE creates a subfolder in the form of k`Aptatrace.KmerLength`alpha`Aptatrace.Alpha`. In that folder, for each identified cluster, AptaTRACE generates the following files:
+AptaTRACE is designed to identify k-mers with significant context shifting scores and to group these into meaningful motifs. AptaTRACE's outputs all results in the folder `results` which is created in the `Experiment.projectPath` directory as specified in the configuration file. For each specific set of parameters, AptaTRACE creates a subfolder in the form of "k"+`Aptatrace.KmerLength`+"alpha"+`Aptatrace.Alpha`. In that folder, for each identified cluster, AptaTRACE generates the following files:
 * aptatrace_K_clusX.txt: Score and k-mers constituting the motif
 * aptatrace_K_clusX_pwm.txt: Sequence logo frequencies
 * aptatrace_K_clusX_pwm.pdf: Sequence logo of the motif
