@@ -93,5 +93,48 @@ PO A G T/U C
 
 #### aptatrace_K_clusX_pwm.pdf
 This file contains the sequence logo in PDF format corresponding to the aptatrace_K_clusX_pwm.txt described above. <br>
-**Example (motif of length 6):**
-<img src="https://www.ncbi.nlm.nih.gov/CBBresearch/Przytycka/software/aptatools/images/pwm.png" alt="PWM" style="width: 100px;"/>
+**Example (motif of length 6):**<br>
+<img src="https://www.ncbi.nlm.nih.gov/CBBresearch/Przytycka/software/aptatools/images/pwm.png" alt="PWM" width="300"/>
+
+#### aptatrace_K_clusX_context.txt
+This file contains the context trace over the selection cycles of a motif. The first line is the header where the first column contains the selection cycle id followed by the order of the secondary structure context order of the file. The following lines contain the context probabilities for each round and context as specified in the header.
+
+**Example (motif of length 6):**<br>
+```txt
+RD	H	B	I	M	D	P
+Round0	0.245	0.040	0.141	0.063	0.015	0.497
+Round1	0.243	0.041	0.139	0.063	0.016	0.498
+Round2	0.247	0.041	0.138	0.062	0.015	0.497
+Round3	0.254	0.038	0.138	0.061	0.015	0.495
+Round4	0.260	0.039	0.136	0.059	0.017	0.489
+Round5	0.274	0.037	0.131	0.059	0.018	0.481
+Round6	0.302	0.037	0.120	0.056	0.019	0.465
+Round7	0.341	0.034	0.106	0.053	0.021	0.445
+Round8	0.395	0.029	0.087	0.046	0.025	0.418
+Round9	0.447	0.025	0.067	0.040	0.027	0.393
+Round10	0.490	0.022	0.049	0.035	0.028	0.376
+```
+
+#### aptatrace_K_clusX_context.pdf
+This file contains the above described Motif Context Trace in PDF form.
+**Example:**<br>
+<img src="https://www.ncbi.nlm.nih.gov/CBBresearch/Przytycka/software/aptatools/images/context_trace.png" alt="PWM" width="300"/>
+
+#### aptatrace_K_clusX_aptamers.txt
+This file contains all aptamers (including primers) from the last selection cycle in which the particular motif was identified.Specifically, it represents the set of aptamers that contain at least one of the kmers constituting the corresponding motif. The aptamers are sorted in decreasing order based on their frequency in that selection cycle (second column). The third columns show reads per million (RPM) measure and the fourth column show the proportion of the aptamers in the last selection round. Only aptamers with frequencies larger than than `Aptatrace.Alpha` are considered.<br>
+**Example**<br>
+```txt
+GGGAGGACGATGCGGAGTTAAGTCGGTGGCTTGGCGGTGAGGGCTGCTGCTTCGGCAGACGACTCGCCCGA	6181	1545	0.15%
+GGGAGGACGATGCGGCGTGAAACTATCCTTTAAGAAGGTCAGTGTGTACTAGCGCCAGACGACTCGCCCGA	5701	1425	0.14%
+GGGAGGACGATGCGGGCCGTTAGGGCGGCGTATAATCCGTGTACTATATTTGAGGCAGACGACTCGCCCGA	4901	1225	0.12%
+GGGAGGACGATGCGGCCACCAGCCCGAGGTCGTTTGATTATGGTTAACACGTGACCAGACGACTCGCCCGA	1786	446	0.04%
+GGGAGGACGATGCGGCGGCGCAGCGACCTGTGGTTAAACGTCGGCGGCCGCTTGGCAGACGACTCGCCCGA	1656	414	0.04%
+GGGAGGACGATGCGGGTTAACGCCCGTCTCCCGTGTCAGTGGGTCTAGTGCGATGCAGACGACTCGCCCGA	1389	347	0.03%
+GGGAGGACGATGCGGGGGCACAGAAATGTGGCGCTGCTTGCCAATGTTAAAGAGCCAGACGACTCGCCCGA	1365	341	0.03%
+GGGAGGACGATGCGGTGGAGGTTAAGTCCCCGCAAATACATACCTTGGTGGGCAGCAGACGACTCGCCCGA	1321	330	0.03%
+GGGAGGACGATGCGGCGCCTAATCTCAAGTTAACGGGGTGGCACCGCTTTCAATCCAGACGACTCGCCCGA	1318	329	0.03%
+GGGAGGACGATGCGGCAGCGTTTTCCTTCTGTTAAGGGTGAAGTCATGTGCCTCACAGACGACTCGCCCGA	1199	299	0.03%
+.
+.
+.
+```
