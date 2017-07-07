@@ -35,3 +35,8 @@ Export.SequenceFormat = fastq
 # If false, the 5' and 3' primers will not be exported
 Export.IncludePrimerRegions = true 
 ```
+
+***
+In what follows, the exact formats in which the individual options are exported will be explained in detail
+### Exporting the Pool
+When AptaSUITE is called with the `-export pool` option, every unique species of the selection will be exported together the occurence TODO ADD  ("Export.PoolCardinalityFormat", "frequencies") OPTION to page
