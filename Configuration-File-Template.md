@@ -96,7 +96,7 @@ Aptacluster.RandomizedRegionSize = 40
 Aptacluster.LSHDimension = 30
 
 # The number of LSH iterations to be performed
-Aptacluster.LSHIterations", 5); 
+Aptacluster.LSHIterations = 5 
 
 # The kmer size used for the distance calculations
 Aptacluster.KmerSize = 3
