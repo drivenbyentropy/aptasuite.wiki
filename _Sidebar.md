@@ -12,6 +12,9 @@
 [Clustering aptamers by sequence][clusteringaptamersbysequencesimilarity]<br>
 [Sequence‐structure motif discovery][sequencestructuremotifidentification]<br>
 [Exporting data][exportingdata]
+# Usage Scenarios
+[Configuration File Template][configurationfiletemplate]<br>
+[Application Pipeline][applicationpipeline]
 
 [whatisaptasuite]: https://github.com/drivenbyentropy/aptasuite/wiki/What-is-AptaSUITE%3F
 [precompiledexecutables]: https://github.com/drivenbyentropy/aptasuite/wiki/Precompiled-Executables
@@ -24,3 +27,4 @@
 [clusteringaptamersbysequencesimilarity]: https://github.com/drivenbyentropy/aptasuite/wiki/Clustering-aptamers-by-sequence-similarity
 [sequencestructuremotifidentification]: https://github.com/drivenbyentropy/aptasuite/wiki/Sequence%E2%80%90structure-motif-identification
 [exportingdata]: https://github.com/drivenbyentropy/aptasuite/wiki/Exporting-Data
+[application pipeline]: https://github.com/drivenbyentropy/aptasuite/wiki/Application-Pipeline
