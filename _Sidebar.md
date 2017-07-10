@@ -27,5 +27,5 @@
 [clusteringaptamersbysequencesimilarity]: https://github.com/drivenbyentropy/aptasuite/wiki/Clustering-aptamers-by-sequence-similarity
 [sequencestructuremotifidentification]: https://github.com/drivenbyentropy/aptasuite/wiki/Sequence%E2%80%90structure-motif-identification
 [exportingdata]: https://github.com/drivenbyentropy/aptasuite/wiki/Exporting-Data
-[configurationfiletemplate]: https://github.com/drivenbyentropy/aptasuite/wiki/Application-Pipeline
+[configurationfiletemplate]: https://github.com/drivenbyentropy/aptasuite/wiki/Configuration-File-Template
 [application pipeline]: https://github.com/drivenbyentropy/aptasuite/wiki/Application-Pipeline
