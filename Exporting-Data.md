@@ -51,7 +51,7 @@ Export.PoolCardinalityFormat = frequencies
 *** 
 
 ### Exporting Selection Cycles
-Exporting the selection cycles will result in a file with the name `SelectionCycle.name``Export.SequenceFormat``[.gz]` in which all aptamers of that round will be written in the specified format. Each individual species will be written as many times as its cardinality in that pool. Headers are constructed as follows `@AptaSuite_APTAMERID SelectionCycle.name length=APTAMERSIZE`.
+Exporting the selection cycles will result in a file with the name `SelectionCycle.name` `Export.SequenceFormat` `[.gz]` in which all aptamers of that round will be written in the specified format. Each individual species will be written as many times as its cardinality in that pool. Headers are constructed as follows `@AptaSuite_APTAMERID SelectionCycle.name length=APTAMERSIZE`.
 
 ***
 
