@@ -90,4 +90,14 @@ APTAMERSEQUENCE APTAMERCOUNT
 
 ***
 
-### 
+### Exporting Structure Information
+Structure information will be exported for all species in the selection in the following format:
+```txt
+>AptaSuite_APTAMERID
+APTAMER_SEQUENCE
+HAIRPIN PROBABILITIES (one per nucleotide in aptamer_sequence)
+BULDGE LOOP PROBABILITIES (one per nucleotide in aptamer_sequence)
+INNER LOOP PROBABILITIES (one per nucleotide in aptamer_sequence)
+MULTI LOOP PROBABILITIES (one per nucleotide in aptamer_sequence)
+DANGLING END PROBABILITIES (one per nucleotide in aptamer_sequence)
+```
