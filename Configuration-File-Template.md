@@ -104,7 +104,7 @@ Aptacluster.KmerSize = 3
 
 ### APTASIM OPTIONS ###
 # Fastq file containing training sequences
-#Aptasim.HmmFile = /home/hoinkaj/aptamers/data_pan/AptaSUITE_TestData/5rounds_flankingbarcodes_forward_small.fasta.gz 
+# Aptasim.HmmFile = /path/to/training/data.fastq.gz 
 
 # Degree of the Markov model
 Aptasim.HmmDegree = 2 
