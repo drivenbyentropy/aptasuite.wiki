@@ -39,4 +39,55 @@ Export.IncludePrimerRegions = true
 ***
 In what follows, the exact formats in which the individual options are exported will be explained in detail
 ### Exporting the Pool
-When AptaSUITE is called with the `-export pool` option, every unique species of the selection will be exported together the occurence TODO ADD  ("Export.PoolCardinalityFormat", "frequencies") OPTION to page
+When AptaSUITE is called with the `-export pool` option, every unique species of the selection will be exported together with the corresponding frequency for that species in each selection cycle. The sequences are sorted by the sum of each row. Furthermore, several export options exist which can be controlled using the following configuration file parameters
+```bash
+# The format in which the cardinalities of the aptamers should be exported 
+# for in each selection cylce. Current options are:
+# * count       : exports the raw counts of each aptamer in the corresponding selection cycle
+# * frequencies : exports the normalized frequencies, i.e. the raw count divided by the pool size of the particular cycle 
+Export.PoolCardinalityFormat = frequencies
+```
+
+*** 
+
+### Exporting Selection Cycles
+Exporting the selection cycles will result in a file with the name `SelectionCycle.name``Export.SequenceFormat``[.gz]` in which all aptamers of that round will be written in the specified format. Each individual species will be written as many times as its cardinality in that pool. Headers are constructed as follows `@AptaSuite_APTAMERID SelectionCycle.name length=APTAMERSIZE`.
+
+***
+
+### Exporting the Cluster Information
+For each selection cycles, one file is created which contains all clusters as identified by AptaCLUSTER. Clusters are sorted by their total number of members and members within each cluster are sorted by count. The format of the resulting file is as follows
+```txt
+>>Cluster_ID
+>Aptamer_ID
+APTAMERSEQUENCE APTAMERCOUNT
+>Aptamer_ID
+APTAMERSEQUENCE APTAMERCOUNT
+...
+>Aptamer_ID
+APTAMERSEQUENCE APTAMERCOUNT
+
+>>Cluster_ID
+>Aptamer_ID
+APTAMERSEQUENCE APTAMERCOUNT
+>Aptamer_ID
+APTAMERSEQUENCE APTAMERCOUNT
+...
+>Aptamer_ID
+APTAMERSEQUENCE APTAMERCOUNT
+
+...
+
+>>Cluster_ID
+>Aptamer_ID
+APTAMERSEQUENCE APTAMERCOUNT
+>Aptamer_ID
+APTAMERSEQUENCE APTAMERCOUNT
+...
+>Aptamer_ID
+APTAMERSEQUENCE APTAMERCOUNT
+```
+
+***
+
+### 
