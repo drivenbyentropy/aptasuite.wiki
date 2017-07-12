@@ -1,1 +1,1 @@
-Add here
+Please refer to the [Release Page](https://github.com/drivenbyentropy/aptasuite/releases/) for the latest versions of AptaTRACE.
