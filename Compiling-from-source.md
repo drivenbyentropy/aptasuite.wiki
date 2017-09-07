@@ -22,6 +22,10 @@ or
 ```shell
 [ERROR] Java heap space -> [Help 1]
 ```
+or 
+```shell
+[ERROR] unable to create new native thread -> [Help 1]
+```
 please try to increase the maximum heap size that maven can use. 
 
 On Unix and Mac platforms, set the following command line flags prior to running `mvn package`.
