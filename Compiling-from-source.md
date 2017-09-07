@@ -12,3 +12,24 @@ java -jar /path/to/aptasuite.jar [options]
 ```
 
 Please refer to the manual for all options and on how to use AptaSUITE properly.
+
+### Troubleshooting
+In case you encounter an out of memory error similar to 
+```shell
+[ERROR] GC overhead limit exceeded -> [Help 1]
+```
+or
+```shell
+[ERROR] Java heap space -> [Help 1]
+```
+please try to increase the maximum heap size that maven can use. 
+
+On Unix and Mac platforms, set the following command line flags prior to running `mvn package`.
+```shell
+export MAVEN_OPTS="-Xmx1g -Xms1g"
+```
+For Windows, try
+```shell
+set MAVEN_OPTS=-Xmx1g -Xms1g
+```
+If you keep getting the error, you might need to adjust the maximum memory from 1g to a larger value. 
