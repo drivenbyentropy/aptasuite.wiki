@@ -3,7 +3,7 @@ AptaSUITE consists of a series of methods which can either be called individuall
 The basic call of AptaSUITE complies with the following pattern:
 
 ```bash
-java -jar /path/to/aptacluster.jar -option1 [-option2] ... [-optionN] -config path/to/configuration/file
+java -jar /path/to/aptasuite.jar -option1 [-option2] ... [-optionN] -config path/to/configuration/file
 ```
 
 Currently, the following options are available:
