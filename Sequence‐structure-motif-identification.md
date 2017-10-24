@@ -97,7 +97,7 @@ This file contains the sequence logo in PDF format corresponding to the aptatrac
 <img src="https://www.ncbi.nlm.nih.gov/CBBresearch/Przytycka/software/aptatools/images/pwm.png" alt="PWM" width="300"/>
 ***
 #### aptatrace_K_clusX_context.txt
-This file contains the context trace over the selection cycles of a motif. The first line is the header where the first column contains the selection cycle id followed by the order of the secondary structure context order of the file. The following lines contain the context probabilities for each round and context as specified in the header.<br>
+This file contains the context trace over the selection cycles of a motif. The first line is the header where the first column contains the selection cycle id followed by the probability the motif occurring in a particular secondary structure context. The contexts H,B,I,M,D, and P correspond to Hairpin, Bulge Loop, Inner Loop, Multiple Loop, Dangling End, and Paired. The following lines contain the context probabilities for each round and context as specified in the header.<br>
 **Example (motif of length 6):**
 ```txt
 RD	H	B	I	M	D	P
@@ -115,7 +115,7 @@ Round10	0.490	0.022	0.049	0.035	0.028	0.376
 ```
 ***
 #### aptatrace_K_clusX_context.pdf
-This file contains the above described Motif Context Trace in PDF form.<br>
+This file contains the above described Motif Context Trace in PDF form. Each column corresponds to a selection cycle whereas the letters H,B,I,M,D, and P correspond to the contexts Hairpin, Bulge Loop, Inner Loop, Multiple Loop, Dangling End, and Paired. The height of each letter is proportional to their probability of occurrence in the pool.<br>
 **Example:**<br>
 <img src="https://www.ncbi.nlm.nih.gov/CBBresearch/Przytycka/software/aptatools/images/context_trace.png" alt="PWM" width="300"/>
 ***
