@@ -8,7 +8,7 @@ Category.property = value
 
 ### Mandatory Parameters
 
-A minimal configuration file must contain at least a description of the SELEX experiment to be processed. This includes a name for the experiment (e.g. the target it was selected against), a short description of the experiment, a project path which will be used to store all data in, and the primer sequences used for the amplification stages of the protocol.
+A minimal configuration file must contain at least a description of the SELEX experiment to be processed. This includes a name for the experiment (e.g. the target it was selected against), a short description of the experiment, a project path which will be used to store all data in, and the primer sequences used for the amplification stages of the protocol. Please note that the 3' primers must be specified in 5' to 3' direction of the aptamer sequence as used during the selection.
 ```bash
 # Experiment configuration
 Experiment.name = "SELEX against target X"
