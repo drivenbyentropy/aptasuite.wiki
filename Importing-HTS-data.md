@@ -56,7 +56,8 @@ AptaplexParser.reverseFiles = path/to/reverse/readsN.fastq
 AptaplexParser.barcodes5Prime = ATGCGT, GACGAC, GGTACC, TCGTAG, CCATGG 
 
 # OPTIONAL (specify only if present in the sequencing data), the three 
-# prime barcodes. Must be in order of SelectionCycles.
+# prime barcodes. Must be in order of SelectionCycles and in 5' to 3' of
+# the Forward Read.
 AptaplexParser.barcodes3Prime = TAGCCA, ATCGAT, AATCAA, ATCGTA, GGTTAA 
 ```
 
