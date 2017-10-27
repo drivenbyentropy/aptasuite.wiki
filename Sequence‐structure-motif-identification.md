@@ -2,6 +2,12 @@ AptaSUITE includes AptaTRACE, a novel approach for the identification of sequenc
 
 ### Required Input Data
 AptaTRACE takes as input the sequenced portion of each round of selection to be analyzed as computed by AptaPLEX (`-parse`) as well secondary structure information for each individual species in the pool. This structural information must be computed prior to running AptaTRACE. For this, the secondary structure prediction tool [CapR](https://github.com/fukunagatsu/CapR) has been ported to Java. In order to predict the secondary structure profiles, AptaSUITE is called with the following parameters
+
+**For AptaSUITE v0.4.3 and higher:**
+```
+java -jar aptasuite.jar -predict structure -config /path/to/configuration/file 
+```
+**For AptaSUITE v0.4.2 and lower:**
 ```
 java -jar aptasuite.jar -structures -config /path/to/configuration/file 
 ```
