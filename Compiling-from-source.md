@@ -1,14 +1,14 @@
-AptaSUITE is written in Java and uses maven to compile and build executable jar files. In order to compile the latest version of AptaSUITE, please make sure than maven and git are installed on your system. Then, issue the following commands in the command line:
+AptaSUITE is written in Java and uses maven to compile and to build executable jar files. In order to compile the latest version of AptaSUITE, please make sure than maven and git are installed on your system. Then, issue the following commands in the command line:
 
 ```shell
 git clone https://github.com/drivenbyentropy/aptasuite.git
 cd aptasuite
-mvn package
+mvn install
 ```
-This will create a `jar` file called `AptaSuite-jar-with-dependencies.jar` in the `target` folder. You can now call AptaSUITE as follows:
+This will create a `zip` file called `aptasuite-x.y.z`, where `x.y.z` corresponds to the current version of the master branch, in the `target` folder. After extracting its content to your folder of choice, you can now call AptaSUITE as follows:
 
 ```shell
-java -jar /path/to/aptasuite.jar [options]
+java -jar /path/to/aptasuite-x.y.z.jar [options]
 ```
 
 Please refer to the manual for all options and on how to use AptaSUITE properly.
