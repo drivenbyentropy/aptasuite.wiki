@@ -10,7 +10,7 @@ java -jar aptasuite.jar -parse -config /path/to/configuration/file
 ### Input Data
 AptaPLEX takes as input the sequencing data of one HT-SELEX experiment in fastq, fasta or raw (one line per sequence) format. It supports both, single-end and paired-end data in either uncompressed or gzipped form. The reads in these files are expected to contain a barcode followed by a 5' primer, the randomized region, and the 3' primer. In other words, the assembled read should have the following format,
 ```
-N(A)-BARCODE-N(B)-PRIMER5-N(C)-PRIMER3-N(D)
+N(A)-BARCODE5-N(B)-PRIMER5-N(C)-PRIMER3-BARCODE3-N(D)
 ```
 where N(A),N(B),N(C), and N(D) can be an arbitrary nucleotide sequence of any length (including 0).
 
