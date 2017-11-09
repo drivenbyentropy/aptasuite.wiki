@@ -21,6 +21,15 @@ Furthermore, when exporting the clusters, the smallest amount of members a clust
 # The smallest amount of members a cluster should contain in order to be exported
 Export.MinimalClusterSize = 1 
 ```
+Here, the definition of 'size' depends on the users choice and can be controlled though the `Export.ClusterFilterCriteria` parameter.
+```bash
+# Defines by which criteria Export.MinimalClusterSize should filter clusters. 
+# Current critearia are [ClusterDiversity, ClusterSize], default is ClusterSize
+# ClusterDiversity: measures the total number of unique sequences in a cluster.
+# ClusterSize: measures the sum of aptamer cardinalities over all cluster members. 
+Export.ClusterFilterCriteria = ClusterSize
+```
+
 
 
 ### Default Parameters
@@ -56,9 +65,11 @@ Exporting the selection cycles will result in a file with the name `SelectionCyc
 ***
 
 ### Exporting the Cluster Information
-For each selection cycles, one file is created which contains all clusters as identified by AptaCLUSTER. Clusters are sorted by their total number of members and members within each cluster are sorted by count. The format of the resulting file is as follows
+For each selection cycles, one file is created which contains all clusters as identified by AptaCLUSTER. Clusters are sorted in descending order according to the criteria defined in `Export.ClusterFilterCriteria` and members within each cluster are sorted by count. 
+
+The format of the resulting file is as follows
 ```txt
->>Cluster_ID
+>>Cluster_ID Cluster_Size_According_To_Criteria
 >Aptamer_ID
 APTAMERSEQUENCE APTAMERCOUNT
 >Aptamer_ID
