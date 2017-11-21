@@ -56,7 +56,7 @@ When AptaSUITE is called with the `-export pool` option, every unique species of
 # * frequencies : exports the normalized frequencies, i.e. the raw count divided by the pool size of the particular cycle 
 Export.PoolCardinalityFormat = frequencies
 ```
-
+The information is written to a file named `pool.txt[.gz]` in the export folder of the project path.
 *** 
 
 ### Exporting Selection Cycles
