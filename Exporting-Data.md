@@ -52,7 +52,7 @@ When AptaSUITE is called with the `-export pool` option, every unique species of
 ```bash
 # The format in which the cardinalities of the aptamers should be exported 
 # for in each selection cylce. Current options are:
-# * count       : exports the raw counts of each aptamer in the corresponding selection cycle
+# * counts      : exports the raw counts of each aptamer in the corresponding selection cycle
 # * frequencies : exports the normalized frequencies, i.e. the raw count divided by the pool size of the particular cycle 
 Export.PoolCardinalityFormat = frequencies
 ```
