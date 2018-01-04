@@ -85,6 +85,10 @@ AptaplexParser.BarcodeTolerance = 1
 
 # Maximal number of mutations allowed in the primer regions
 AptaplexParser.PrimerTolerance = 3 
+
+# If DNA aptamers were used during the selection, it is likely that they were sequenced in reverse complement order
+# By setting this option to true, AptaPlex will automatically convert the cDNA back into DNA
+AptaplexParser.StoreReverseComplement = False
 ```
 
 AptaPLEX processes the reads in parallel using a producer-consumer model. The size of the queue containing the items to be processed can be controlled with
