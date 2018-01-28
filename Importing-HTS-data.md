@@ -18,8 +18,8 @@ where N(A),N(B),N(C), and N(D) can be an arbitrary nucleotide sequence of any le
 The following options must be specified on order for AptaPLEX to succeed.
 ```bash
 # If the data has previously been de-multiplexed using a third party tool and is 
-# present as one file per selection cycle, set this value to true. The default is false.
-AptaplexParser.isPerFile = False
+# present as one file per selection cycle, set this value to true. The default is true.
+AptaplexParser.isPerFile = true
 ```
 
 If `AptaplexParser.isPerFile = True`, the following parameters specify the input data
