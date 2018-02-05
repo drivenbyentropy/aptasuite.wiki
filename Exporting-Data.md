@@ -1,5 +1,10 @@
 Apart from AptaTRACE, which exports data directly each time it is executed, AptaSUITE offers a rich array of export options in order to write the processed data to file in various formats. Currently, exporting the pool (i.e. all unique aptamers encountered during the SELEX procedure), the individual selection cycles (all aptamers which where sequenced for a particular round), the structure information for each aptamer, as well as the clusters as computed by AptaCLUSTER can be exported. 
 
+## Graphical User Interface
+Use the ``Export Data`` option from the ``Experiment`` menu to open the wizard which will guide you through the export process.
+
+## Command Line Interface
+
 In order to export all of these data, AptaSUITE can be called as follows (note that there must not be any spaces between the comma separated list):
 ```
 java -jar aptasuite.jar -export pool,cycles,structures,clusters -config /path/to/configuration/file 
