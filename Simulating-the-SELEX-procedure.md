@@ -9,6 +9,11 @@ The sampling step simulates incubation, binding, partitioning, and washing of a 
 ### Amplification
 In order to restore the pool to its original size, we simulate a number of PCR cycles in which the amplification efficiency e as well as the mutation probability p can be specified. The number of required PCR cycles is automatically computed. In each PCR cycle, every aptamer is then subject to amplification as many times as its current count and in dependency of the specified probability of amplification and based on the mutation probability, the sequence is either duplicated or a mutant is introduced into the pool.
 
+## Graphical User Interface
+Use the ``New Simulated Experiment`` option in the ``File`` menu to open the wizard which will guide you through the creation of a simulated data set.
+
+## Command Line Interface
+
 AptaSIM can be called with the following command within AptaSUITE:
 ```
 java -jar aptasuite.jar -simulate -config /path/to/configuration/file
