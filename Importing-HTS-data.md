@@ -7,6 +7,11 @@ AptaPLEX can be called with the following command within AptaSUITE:
 java -jar aptasuite.jar -parse -config /path/to/configuration/file
 ```
 
+## Graphical User Interface
+Use the ``New Experiment`` option in the ``File`` menu to start the Wizard which will guide you though importing data into AptaSuite.
+
+## Command Line Interface
+
 ### Input Data
 AptaPLEX takes as input the sequencing data of one HT-SELEX experiment in fastq, fasta or raw (one line per sequence) format. It supports both, single-end and paired-end data in either uncompressed or gzipped form. The reads in these files are expected to contain a barcode followed by a 5' primer, the randomized region, and the 3' primer. In other words, the assembled read should have the following format,
 ```
