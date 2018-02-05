@@ -1,3 +1,12 @@
+## Graphical User Interface
+To open the GUI, either double-click on the executable jar file called ``aptasuite-x.y.z.jar`` or call the jar file from command line without parameters (``x.y.z`` corresponds to the version you downloaded):
+```
+$ java -jar aptasuite-x.y.z.jar
+```
+Then, follow the instructions on the screen to get started.
+
+## Command Line Interface
+
 AptaSUITE consists of a series of methods which can either be called individually or chained together to create data workflows. 
 
 The basic call of AptaSUITE complies with the following pattern:
