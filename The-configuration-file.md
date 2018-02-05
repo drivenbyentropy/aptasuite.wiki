@@ -1,3 +1,7 @@
+## Graphical User Interface
+The configuration file with automatically be generated when creating a new experiment and updated with the according parameters when running a particular algorithm. Note that once created, the file is compatible with the command line version and can be used interchangeably.
+
+## Command Line Interface
 Since AptaSUITE comprises a collection of tools, passing all relevant configuration parameters over the command line would be very time consuming and ineffective. Hence, a central configuration files together with sensible default values where applicable is used and passed to AptaSUITE with each call. In the following the general architecture of the file is discussed, as well as a list of default parameters providing a basic configuration for AptaSUITE. Additional required parameters for each subroutine are discussed in their corresponding sections of the manual.
 
 Each parameter in the file takes the shape of 
