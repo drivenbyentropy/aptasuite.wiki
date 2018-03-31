@@ -7,6 +7,18 @@ AptaPLEX can be called with the following command within AptaSUITE:
 java -jar aptasuite.jar -parse -config /path/to/configuration/file
 ```
 
+## Parsing Statistics
+During parsing, a number of statistics are displayed in real time in both the CLI and GUI which are aimed at providing an overview of the data import progress. These are
+
+* **Total Processed Reads**: The total number of reads which have been processed including accepted and discarded reads.
+* **Total Accepted Reads**: The number of reads which have passed all the quality controls and parsing checks.
+* **Contig Assembly Failure**: The number of reads which were discarded due to AptaPLEX not being able to assemble the forward and reverse read into a continuous contig (only in paired end mode).
+* **Invalid Alphabet**: The number of reads discarded due to the contig containing letter other than `A`, `C`, `G`, or `T`.
+* **5' Primer Error**: The number of reads discarded due to not being able to identify the 5' primer on the contig.
+* **3' Primer Error**: The number of reads discarded due to not being able to identify the 3' primer on the contig.
+* **Invalid Cycle**: The number of reads discarded because no barcode could be matched to the contig (only in multiplexed mode).
+* **Total Primer Overlaps**: Number of discarded reads due to the identified 5' and 3' primer regions overlapping on the contig.
+
 ## Graphical User Interface
 Use the ``New Experiment`` option in the ``File`` menu to start the Wizard which will guide you though importing data into AptaSuite.
 
