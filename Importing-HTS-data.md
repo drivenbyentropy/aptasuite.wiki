@@ -112,3 +112,15 @@ AptaPLEX processes the reads in parallel using a producer-consumer model. The si
 ```bash
 AptaplexParser.BlockingQueueSize = 500
 ```
+
+### Optional Parameters
+Depending on the data at hand, the user might wish to only include aptamers within a certain range of the desired randomized region length, e.g. to account for a small number of insertions or deletions that were introduced during the selection. As of v0.8.8, this behavior can be configured using the following parameters. 
+
+```bash
+# Specifies the smallest randomized region size to be accepted (inclusive)
+AptaplexParser.randomizedRegionSizeLowerBound = 45
+
+# Specifies the largest randomized region size to be accepted (inclusive)
+AptaplexParser.randomizedRegionSizeLowerBound = 55
+```
+Note that if `Experiment.randomizedRegionSize`, is specified, the range will be ignored in favor of this parameter.
