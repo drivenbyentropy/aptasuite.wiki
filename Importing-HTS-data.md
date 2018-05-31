@@ -121,6 +121,6 @@ Depending on the data at hand, the user might wish to only include aptamers with
 AptaplexParser.randomizedRegionSizeLowerBound = 45
 
 # Specifies the largest randomized region size to be accepted (inclusive)
-AptaplexParser.randomizedRegionSizeLowerBound = 55
+AptaplexParser.randomizedRegionSizeUpperBound = 55
 ```
 Note that if `Experiment.randomizedRegionSize`, is specified, the range will be ignored in favor of this parameter.
