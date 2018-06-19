@@ -17,6 +17,9 @@ java -jar /path/to/aptasuite.jar -option1 [-option2] ... [-optionN] -config path
 
 Currently, the following options are available:
 ```
+usage: AptaSUITE [-cluster] -config <path> [-export
+       <pool,cycles,clusters,structure>] [-help] [-net] [-parse |
+       -simulate] [-predict <structure,bppm>]  [-trace]
  -cluster                                   Applies AptaCLUSTER to the
                                             dataset using the parameters
                                             as specified in the
@@ -44,22 +47,32 @@ Currently, the following options are available:
                                             structural data for the
                                             aptamer pool to file.
  -help                                      print this message
- -parse                                     Runs AptaPLEX and creates a 
+ -net                                       Experimental branch: AptaNET
+ -parse                                     Runs AptaPLEX and creates a
                                             new aptamer pool and
                                             associated selection cycles
                                             according to the configuration
                                             file. Note, this option is
                                             mutually exclusive with
                                             -simulate.
+ -predict <structure,bppm>                  Performs several structural
+                                            predictions of all aptamers in
+                                            the pool and stores them on
+                                            disk.
+                                            Arguments:
+                                            structure: Predicts the
+                                            context probabilities for each
+                                            nuceotide position of every
+                                            species in the pool
+                                            bppm: Predicts the base pair
+                                            probabilities for each
+                                            possible pair of nucleodites
+                                            in every species.
  -simulate                                  Creates a new aptamer pool
                                             using AptaSIM according to the
                                             configuration file. Note, this
                                             option is mutually exclusive
                                             with -parse
- -structures                                Predicts the structural
-                                            ensamble of all aptamers in
-                                            the pool and stores them on
-                                            disk
  -trace                                     Applies AptaTRACE to the
                                             dataset using the parameters
                                             as specified in the
