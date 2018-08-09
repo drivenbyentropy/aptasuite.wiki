@@ -1,4 +1,4 @@
-AptaSUITE requires Java v1.8+ and JavaFX (for using the GUI only) when using the precompiled jar file. When compiling from source, maven v.3.1.0 or higher is required as well. 
+AptaSUITE requires Java v1.8+ and JavaFX (for using the GUI only) when using the precompiled jar file. When compiling from source, maven v.3.1.0 or higher is required as well. It is highly recomended to use the 64-bit version of Java for best performance.
 
 Please note that depending on your Java distribution, JavaFX might not be contained within the installed package. For instance, Oracles Java does ship with JavaFX whereas the open Java implementations typically require the additional installation of then `openjfx` package.
 
