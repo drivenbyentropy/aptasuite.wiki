@@ -109,8 +109,8 @@ AptaplexParser.StoreReverseComplement = False
 
 # If set to true, AptaPlex will attempt to demultiplex and extract the randomized region of 
 # of the reverse complement of a contig should the initial attempt have failed. This setting is
-# should be set to true if you expect aptamers to be present in a mixture of forward and 
-# reverse-complements in your sequencing data
+# useful if you expect aptamers to be present as a mixture of forward and 
+# reverse-complements orientations in your sequencing data
 AptaplexParser.CheckReverseComplement = False
 ```
 
