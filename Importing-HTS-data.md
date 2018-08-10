@@ -106,6 +106,12 @@ AptaplexParser.PrimerTolerance = 3
 # If DNA aptamers were used during the selection, it is likely that they were sequenced in reverse complement order
 # By setting this option to true, AptaPlex will automatically convert the cDNA back into DNA
 AptaplexParser.StoreReverseComplement = False
+
+# If set to true, AptaPlex will attempt to demultiplex and extract the randomized region of 
+# of the reverse complement of a contig should the initial attempt have failed. This setting is
+# should be set to true if you expect aptamers to be present in a mixture of forward and 
+# reverse-complements in your sequencing data
+AptaplexParser.CheckReverseComplement = False
 ```
 
 AptaPLEX processes the reads in parallel using a producer-consumer model. The size of the queue containing the items to be processed can be controlled with
