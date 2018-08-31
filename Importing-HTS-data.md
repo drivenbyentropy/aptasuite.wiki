@@ -118,6 +118,10 @@ AptaplexParser.CheckReverseComplement = False
 # In addition, it is assumed that the data has already been demultiplexed. In other words, AptaplexParser.isPerFile 
 # needs to be set to true
 AptaplexParser.OnlyRandomizedRegionInData = False
+
+# If set to true, AptaPlex will dump all read which failed processing for any reason to a fastq file located
+# in the export folder of the project and named undetermined.fastq.gz
+AptaplexParser.UndeterminedToFile = False
 ```
 
 AptaPLEX processes the reads in parallel using a producer-consumer model. The size of the queue containing the items to be processed can be controlled with
