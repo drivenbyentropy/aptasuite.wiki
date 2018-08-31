@@ -115,7 +115,8 @@ AptaplexParser.CheckReverseComplement = False
 
 # If set to true, AptaPlex will assume that the barcodes AND the Primers have already been removed
 # by a third party application and will import the sequences without any checks (other than nucleotide validity).
-# In addition, it is assumed that the data has already been demultiplexed. 
+# In addition, it is assumed that the data has already been demultiplexed. In other words, AptaplexParser.isPerFile 
+# needs to be set to true
 AptaplexParser.OnlyRandomizedRegionInData = False
 ```
 
