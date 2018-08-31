@@ -112,6 +112,11 @@ AptaplexParser.StoreReverseComplement = False
 # useful if you expect aptamers to be present as a mixture of forward and 
 # reverse-complements orientations in your sequencing data
 AptaplexParser.CheckReverseComplement = False
+
+# If set to true, AptaPlex will assume that the barcodes AND the Primers have already been removed
+# by a third party application and will import the sequences without any checks (other than nucleotide validity).
+# In addition, it is assumed that the data has already been demultiplexed. 
+AptaplexParser.OnlyRandomizedRegionInData = False
 ```
 
 AptaPLEX processes the reads in parallel using a producer-consumer model. The size of the queue containing the items to be processed can be controlled with
