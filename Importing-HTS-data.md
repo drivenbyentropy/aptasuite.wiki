@@ -120,7 +120,7 @@ AptaplexParser.CheckReverseComplement = False
 AptaplexParser.OnlyRandomizedRegionInData = False
 
 # If set to true, AptaPlex will dump all read which failed processing for any reason to a fastq file located
-# in the export folder of the project and named undetermined.fastq.gz
+# in the export folder of the project. The naming convention for these files is undetermined_name_of_source_file.fastq.[gz]
 AptaplexParser.UndeterminedToFile = False
 ```
 
