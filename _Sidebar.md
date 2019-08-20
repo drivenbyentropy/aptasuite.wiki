@@ -23,6 +23,7 @@
 [compilingfromsource]: https://github.com/drivenbyentropy/aptasuite/wiki/Compiling-from-source
 [systemrequirements]: https://github.com/drivenbyentropy/aptasuite/wiki/System-requirements
 [frequentissues]: https://github.com/drivenbyentropy/aptasuite/wiki/Frequent-issues
+[reportanissues]: https://github.com/drivenbyentropy/aptasuite/wiki/Report-an-issue
 [basicusage]: https://github.com/drivenbyentropy/aptasuite/wiki/Basic-Usage
 [configurationfile]: https://github.com/drivenbyentropy/aptasuite/wiki/The-configuration-file
 [importinghtsdata]: https://github.com/drivenbyentropy/aptasuite/wiki/Importing-HTS-data
