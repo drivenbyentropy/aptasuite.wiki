@@ -2,7 +2,7 @@
 [What is AptaSUITE?][whatisaptasuite]<br>
 [System Requirements][systemrequirements]<br>
 [Frequent Issues][frequentissues]<br>
-[Report an Issue][reportissue]
+[Report an Issue][reportanissue]
 # Installation
 [Precompiled executables][precompiledexecutables]<br>
 [Compiling from source][compilingfromsource]
