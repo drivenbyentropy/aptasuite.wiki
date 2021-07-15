@@ -140,3 +140,9 @@ AptaplexParser.randomizedRegionSizeLowerBound = 45
 AptaplexParser.randomizedRegionSizeUpperBound = 55
 ```
 Note that if `Experiment.randomizedRegionSize`, is specified, the range will be ignored in favor of this parameter.
+
+### Batch Mode
+Starting with version 0.9.7b, a new option called batch mode has been added to AptaSuite. When activated, this option will import every sequence without checking for the presence of primers or barcodes and will only check if the length of the sequence conforms to either `Experiment.randomizedRegionSize`, or `AptaplexParser.randomizedRegionSizeLowerBound` - `AptaplexParser.randomizedRegionSizeUpperBound`. Note that for this mode to work, the input files _must_ be demultiplex and single-read. This mode is useful when wanting to import preprocessed aptamers without any primers attached to them and analyze these within AptaSuite. To activate batch mode, set
+```bash
+AptaplexParser.BatchMode = true
+```
